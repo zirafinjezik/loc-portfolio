@@ -1,0 +1,17 @@
+---
+layout: default
+---
+<article class="case-study">
+  <p class="back"><a href="{{ '/' | relative_url }}">&larr; index</a></p>
+  <h1>{{ page.title }}</h1>
+
+  <dl class="record">
+    <div><dt>client</dt><dd>{{ page.client }}</dd></div>
+    <div><dt>role</dt><dd>{{ page.role }}</dd></div>
+    <div><dt>timeframe</dt><dd>{{ page.timeframe }}</dd></div>
+    {% if page.tools %}<div><dt>tools</dt><dd>{{ page.tools | join: ", " }}</dd></div>{% endif %}
+    <div><dt>tags</dt><dd>{% for t in page.tags %}<span class="tag">{{ t }}</span>{% endfor %}</dd></div>
+  </dl>
+
+  {{ content }}
+</article>

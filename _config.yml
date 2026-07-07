@@ -1,0 +1,19 @@
+title: Natalija Marić
+email: info@zirafinjezik.hr
+description: >-
+  Localization engineer and LQA specialist. String QA automation,
+  terminology systems, and quality pipelines for games and software.
+
+url: "https://zirafinjezik.github.io"
+baseurl: "/loc-portfolio"
+
+collections:
+  case_studies:
+    output: true
+    permalink: /case-studies/:name/
+
+defaults:
+  - scope:
+      type: case_studies
+    values:
+      layout: case-study

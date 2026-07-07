@@ -1,0 +1,27 @@
+---
+layout: default
+---
+<section class="hero">
+  <p class="string-key">portfolio.headline = <b>"Localization systems that don't rot."</b></p>
+  <h1>I build the QA systems that keep translated games shippable.</h1>
+  <p class="lede">Localization engineer and LQA specialist, 14+ years, EN&rarr;DE, EN&rarr;HR, DE&harr;HR. I turn one-time QA passes into pipelines that run on every change.</p>
+</section>
+
+<p class="section-label">case studies</p>
+{% assign studies = site.case_studies | sort: "date" | reverse %}
+{% for cs in studies %}
+<a class="cs-card" href="{{ cs.url | relative_url }}">
+  <h2>{{ cs.title }}</h2>
+  <p>{{ cs.outcome }}</p>
+  {% for t in cs.tags %}<span class="tag">{{ t }}</span>{% endfor %}
+</a>
+{% endfor %}
+
+<p class="section-label">live tools</p>
+<ul class="tools">
+  <li><span class="k"><a href="https://lqa.zirafinjezik.hr">lqa.zirafinjezik.hr</a></span><span class="d">String QA: character limits, placeholders, punctuation, whitespace, numbers</span></li>
+  <li><span class="k"><a href="https://mqm.zirafinjezik.hr">mqm.zirafinjezik.hr</a></span><span class="d">MQM CORE error scoring with Excel LQA reports</span></li>
+  <li><span class="k"><a href="https://tmx.zirafinjezik.hr">tmx.zirafinjezik.hr</a></span><span class="d">TMX locale conversion with a TM health readout</span></li>
+  <li><span class="k"><a href="https://game.zirafinjezik.hr">game.zirafinjezik.hr</a></span><span class="d">LQA training game: spot and classify translation errors against the clock</span></li>
+  <li><span class="k"><a href="https://github.com/zirafinjezik/loc-qa-pipeline">loc-qa-pipeline</a></span><span class="d">The tools wired into CI: a QA gate on every commit</span></li>
+</ul>

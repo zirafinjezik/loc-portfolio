@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.title %}{{ page.title }} · {% endif %}{{ site.title }}</title>
+  <meta name="description" content="{{ page.outcome | default: site.description | strip_newlines }}">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+</head>
+<body>
+  <header class="site-head">
+    <a class="wordmark" href="{{ '/' | relative_url }}">natalija.maric</a>
+    <nav>
+      <a href="{{ '/about/' | relative_url }}">about</a>
+      <a href="{{ '/services/' | relative_url }}">services</a>
+      <a href="https://github.com/zirafinjezik">github</a>
+    </nav>
+  </header>
+  <main>
+    {{ content }}
+  </main>
+  <footer class="site-foot">
+    <span class="key">contact</span>
+    <a href="mailto:info@zirafinjezik.hr">info@zirafinjezik.hr</a>
+    <a href="https://www.linkedin.com/in/natalija-maric-zirafinjezik">LinkedIn</a>
+    <a href="https://zirafinjezik.hr">zirafinjezik.hr</a>
+  </footer>
+</body>
+</html>
