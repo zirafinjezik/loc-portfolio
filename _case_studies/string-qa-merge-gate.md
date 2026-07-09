@@ -36,6 +36,6 @@ Adding a locale means adding one JSON file. The gate picks it up by filename.
 
 ## Outcome
 
-The gate earned its keep on day one. My first content commit rewrote a German string to "Drücke START, um das Spiel zu beginnen.", 39 characters against a limit of 32. The build failed with `Length: 39/32 chars, overflow by 7` before the change could merge. I raised the limit deliberately, in a reviewed commit, and the run went green.
+The gate earned its keep on day one. My first content commit rewrote a German string to "Drücke START, um das Spiel zu beginnen.", 39 characters against a limit of 32. The build failed (https://github.com/zirafinjezik/loc-qa-pipeline/actions/runs/28871564397) with `Length: 39/32 chars, overflow by 7` before the change could merge. I raised the limit deliberately, in a reviewed commit, and the run went green.
 
 A limit violation is now a decision someone makes on purpose, with a log entry, instead of a surprise in a build three weeks later.
