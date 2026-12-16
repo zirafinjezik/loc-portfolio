@@ -20,6 +20,6 @@ permalink: /services/
 
 **Translation and review.** EN→DE, EN→HR, DE↔HR. Medical devices, technical documentation, software UI, games.
 
-Email [zirafinjezik@gmail.com](mailto:zirafinjezik@gmail.com) with what's breaking; I'll tell you whether I'm the right person for it.
+Email [info@zirafinjezik.hr](mailto:info@zirafinjezik.hr) with what's breaking; I'll tell you whether I'm the right person for it.
 
 </article>
