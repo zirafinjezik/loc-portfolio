@@ -8,11 +8,11 @@ permalink: /about/
 
 # About
 
-I'm Natalija Marić, a localization engineer and LQA specialist based in Croatia. I run Žirafin jezik j.d.o.o.
+I'm Natalija Marić. I run Žirafin jezik j.d.o.o., a localization studio in Zagreb.
 
-14+ years in localization, most of it in games. Working pairs: EN→DE, EN→HR, DE↔HR.
+14+ years in localization. German and Croatian are my native languages; I work EN→DE, EN→HR and DE↔HR. Most of my current work is medical device documentation and software UI, alongside technical documentation for industrial and energy products. My earlier years were mostly games, and I still take them on.
 
-My work sits where translation meets engineering: string QA automation, MQM-based review programs, terminology systems, TMX and TM maintenance, and the tooling that keeps all of it running after the initial delivery.
+My work sits where translation meets operations: TMS administration, workflow automation in n8n, MQM-based quality programs, terminology systems, and TM maintenance. The common thread is that a check or a workflow should keep running after the first delivery, without someone remembering to start it.
 
 I work hands-on across the usual CAT and TMS stack (memoQ, Trados Studio, Phrase, Crowdin, Lokalise, Smartling, XTM, and a long tail of others) and build my own tools where the stack has gaps. The tools on the [index page](/) are live and open source.
 
