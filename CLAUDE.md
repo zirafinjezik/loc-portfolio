@@ -1,6 +1,6 @@
 # Instructions for Claude
 
-This is a public portfolio site for a localization solutions architect. Jekyll on GitHub Pages.
+This is a public portfolio site for a localization operations and engineering practice (medical devices and software first, games second). Jekyll on GitHub Pages. The title "Solutions Architect" and "AI" in titles are not used anywhere on the site.
 
 ## Adding a case study
 
